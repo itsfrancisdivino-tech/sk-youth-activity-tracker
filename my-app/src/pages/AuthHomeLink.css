@@ -1,0 +1,38 @@
+.auth-home-link {
+    position: fixed;
+    z-index: 5;
+    top: 20px;
+    left: clamp(16px, 3vw, 38px);
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+    padding: 0 13px;
+    border: 1px solid rgba(255, 255, 255, .42);
+    border-radius: 9px;
+    color: #fff;
+    background: rgba(11, 39, 56, .28);
+    backdrop-filter: blur(8px);
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .15s ease, border-color .15s ease;
+}
+
+.auth-home-link:hover {
+    border-color: rgba(255, 255, 255, .72);
+    background: rgba(11, 39, 56, .52);
+}
+
+.auth-home-link:focus-visible {
+    outline: 3px solid #f7d373;
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    .auth-home-link {
+        top: 12px;
+        left: 12px;
+        min-height: 36px;
+        font-size: 10px;
+    }
+}

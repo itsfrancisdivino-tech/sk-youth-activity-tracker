@@ -1,0 +1,79 @@
+.app-footer {
+    flex: 0 0 auto;
+    width: 100%;
+    color: #15384a;
+    background: #f7f6f0;
+    border-top: 1px solid rgba(226, 224, 215, .9);
+}
+
+.app-footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    max-width: 1680px;
+    min-height: 64px;
+    margin: 0 auto;
+    padding: 10px 40px;
+}
+
+.app-footer-brand,
+.app-footer-note {
+    display: flex;
+    align-items: center;
+}
+
+.app-footer-brand { gap: 12px; min-width: 0; }
+.app-footer-mark {
+    position: relative;
+    display: inline-block;
+    flex: 0 0 auto;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #f6c54e;
+}
+.app-footer-mark span {
+    position: absolute;
+    right: -3px;
+    bottom: -2px;
+    width: 9px;
+    height: 9px;
+    border: 1.5px solid #f7f6f0;
+    border-radius: 50%;
+    background: #167f79;
+}
+.app-footer-brand-copy { display: grid; gap: 3px; min-width: 0; }
+.app-footer-brand-copy strong { color: #15384a; font-size: 12px; font-weight: 750; line-height: 1.2; }
+.app-footer-brand-copy span,
+.app-footer-note { color: #788681; font-size: 10px; line-height: 1.4; }
+.app-footer-note { flex: 0 0 auto; gap: 8px; text-align: right; }
+.app-footer-separator { color: #d5b657; font-weight: 800; }
+
+.app-footer--auth {
+    position: relative;
+    z-index: 2;
+    width: calc(100% + 48px);
+    margin-left: -24px;
+    color: #e9f1ed;
+    background: #113745;
+    border-top-color: rgba(255, 255, 255, .16);
+
+}
+.app-footer--auth .app-footer-inner { max-width: none; min-height: 60px; padding-right: 28px; padding-left: 28px; }
+.app-footer--auth .app-footer-mark span { border-color: #123846; }
+.app-footer--auth .app-footer-brand-copy strong { color: #fff; }
+.app-footer--auth .app-footer-brand-copy span,
+.app-footer--auth .app-footer-note { color: rgba(237, 244, 240, .72); }
+
+@media (max-width: 900px) {
+    .app-footer-inner { padding-right: 24px; padding-left: 24px; }
+}
+
+@media (max-width: 560px) {
+    .app-footer-inner { align-items: flex-start; flex-direction: column; gap: 9px; min-height: 0; padding: 13px 16px; }
+    .app-footer-note { padding-left: 24px; text-align: left; }
+    .app-footer--auth { width: calc(100% + 32px); margin-left: -16px; }
+    .app-footer--auth .app-footer-inner { padding: 13px 20px; }
+}

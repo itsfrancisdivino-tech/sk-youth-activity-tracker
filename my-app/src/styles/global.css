@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body, #root {
+    height: 100%;
+}
+
+body {
+    font-family: var(--font-sans);
+    color: var(--text-primary);
+    background: var(--background);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(24, 124, 120, 0.28);
+    outline-offset: 2px;
+}
+
+input, select, textarea {
+    font-family: inherit;
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.page-heading {
+    color: var(--text-primary);
+    font-size: clamp(1.45rem, 2vw, 1.8rem);
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+}
+
+.page-sub {
+    max-width: 720px;
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+}
+
+.section-title {
+    color: var(--text-primary);
+    font-size: 1rem;
+    font-weight: 750;
+    letter-spacing: -0.015em;
+    text-transform: none;
+}
+
+::selection {
+    color: var(--primary);
+    background: rgba(232, 181, 71, 0.35);
+}
+
+.dash-welcome {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    min-height: 205px;
+    overflow: hidden;
+    padding: 30px 34px;
+    margin-bottom: 25px;
+    color: #fff;
+    background: linear-gradient(118deg, var(--card-banner-start) 0%, var(--card-banner-mid) 55%, var(--card-banner-end) 100%);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+}
+.dash-welcome > div:first-child { max-width: 610px; position: relative; z-index: 1; }
+.welcome-eyebrow { color: #fff1bd; font-size: 10px; font-weight: 800; letter-spacing: .15em; margin-bottom: 11px; }
+.dash-welcome h2 { color: #fff; font-size: clamp(1.8rem, 3vw, 2.55rem); line-height: 1.08; letter-spacing: -.045em; margin: 0 0 9px; }
+.dash-welcome p { color: rgba(255,255,255,.76); font-size: 14px; margin: 0; max-width: 520px; }
+.welcome-date { margin-top: 19px; color: rgba(255,255,255,.62); font-size: 12px; font-weight: 650; letter-spacing: .03em; }
+.welcome-action { z-index: 1; display: inline-flex; align-items: center; gap: 9px; flex-shrink: 0; padding: 12px 15px; color: var(--primary); background: var(--accent); border: 0; border-radius: 11px; font-size: 13px; font-weight: 750; box-shadow: 0 4px 10px rgba(0,0,0,.1); }
+.welcome-action:hover { background: #f0c563; transform: translateY(-1px); }
+.welcome-orbit { position: absolute; right: 12%; top: -112px; width: 310px; height: 310px; border: 1px solid rgba(255,255,255,.28); border-radius: 50%; z-index: -1; }
+.welcome-orbit::before,.welcome-orbit::after,.welcome-orbit span { content:""; position:absolute; border:1px solid rgba(255,255,255,.12); border-radius:50%; inset:24px; }
+.welcome-orbit::after { inset:49px; }
+.welcome-orbit span:nth-child(1) { inset:75px; }
+.welcome-orbit span:nth-child(2) { inset:102px; }
+.welcome-orbit span:nth-child(3) { width:10px;height:10px;inset:auto;right:46px;bottom:58px;background:var(--accent);border:0; }
+
+.stat-card { border: 0; border-radius: 13px; box-shadow: var(--shadow-sm); }
+.stat-card.clickable:hover { box-shadow: var(--shadow-md); }
+.section { margin-bottom: 30px; }
+.section-header { margin-bottom: 14px; }
+.mini-card { border-color: rgba(226,224,215,.8); box-shadow: var(--shadow-sm); }
+.mini-card:hover { box-shadow: var(--shadow-md); }
+.mini-icon { background: var(--teal-light); color: var(--black); }
+.alert-banner { border: 0; box-shadow: var(--shadow-sm); }
+.alert-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; background: rgba(255,255,255,.62); color: var(--warning); font-size: 20px; }
+
+.form-card,.report-controls,.report-panel,.table-wrap,.records-list,.participation-list {
+    box-shadow: var(--shadow-sm);
+}
+.form-card { border-color: rgba(226,224,215,.8); border-radius: 15px; }
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus,
+.report-select:focus,.search-input:focus { border-color: var(--black); box-shadow: 0 0 0 3px rgba(24,124,120,.1); }
+.empty-state { border-radius: 14px; background: rgba(255,255,255,.78); }
+
+@media (max-width: 700px) {
+    .dash-welcome { min-height: 0; align-items: flex-start; flex-direction: column; padding: 25px; }
+    .welcome-orbit { right: -110px; top: -165px; }
+}
+

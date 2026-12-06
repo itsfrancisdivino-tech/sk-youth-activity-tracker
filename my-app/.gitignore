@@ -1,0 +1,19 @@
+# Dependencies and generated files
+**/node_modules/
+**/build/
+**/coverage/
+
+# Environment files and secrets
+.env
+**/.env
+.env.*
+**/.env.*
+!**/.env.example
+
+# User uploads and screenshots
+server/uploads/
+server/Screenshots/
+
+# Logs and OS files
+*.log
+.DS_Store
